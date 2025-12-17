@@ -1,0 +1,633 @@
+2025-12-17 14:22:31,242 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 14:22:52,256 | INFO | ETL STARTED | DRY_RUN=True
+2025-12-17 14:24:48,610 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 14:27:11,064 | INFO | ETL STARTED | DRY_RUN=True
+2025-12-17 14:28:50,327 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 14:28:50,328 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 14:28:50,883 | ERROR | ifgpdigest.xlsx | Row 1 | Multi value kosong: Categories
+2025-12-17 14:28:50,890 | ERROR | ifgpdigest.xlsx | Row 2 | Multi value kosong: Categories
+2025-12-17 14:28:50,893 | ERROR | ifgpdigest.xlsx | Row 3 | Multi value kosong: Categories
+2025-12-17 14:28:50,897 | ERROR | ifgpdigest.xlsx | Row 4 | Multi value kosong: Categories
+2025-12-17 14:28:50,900 | ERROR | ifgpdigest.xlsx | Row 5 | Multi value kosong: Categories
+2025-12-17 14:28:50,903 | ERROR | ifgpdigest.xlsx | Row 6 | Multi value kosong: Categories
+2025-12-17 14:28:50,906 | ERROR | ifgpdigest.xlsx | Row 7 | Multi value kosong: Categories
+2025-12-17 14:28:50,918 | ERROR | ifgpdigest.xlsx | Row 8 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:50,920 | ERROR | ifgpdigest.xlsx | Row 9 | Multi value kosong: Categories
+2025-12-17 14:28:50,923 | ERROR | ifgpdigest.xlsx | Row 10 | Multi value kosong: Categories
+2025-12-17 14:28:50,928 | ERROR | ifgpdigest.xlsx | Row 11 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:50,935 | ERROR | ifgpdigest.xlsx | Row 12 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:50,940 | ERROR | ifgpdigest.xlsx | Row 13 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:50,947 | ERROR | ifgpdigest.xlsx | Row 14 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:50,953 | ERROR | ifgpdigest.xlsx | Row 15 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:50,955 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 14:28:50,961 | ERROR | ifgpdigest.xlsx | Row 17 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:50,966 | ERROR | ifgpdigest.xlsx | Row 18 | Multi value kosong: Categories
+2025-12-17 14:28:50,972 | ERROR | ifgpdigest.xlsx | Row 19 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:50,975 | ERROR | ifgpdigest.xlsx | Row 20 | Multi value kosong: Categories
+2025-12-17 14:28:50,984 | ERROR | ifgpdigest.xlsx | Row 21 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:50,989 | ERROR | ifgpdigest.xlsx | Row 22 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:50,990 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 14:28:50,997 | ERROR | ifgpdigest.xlsx | Row 24 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,005 | ERROR | ifgpdigest.xlsx | Row 25 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,014 | ERROR | ifgpdigest.xlsx | Row 26 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,019 | ERROR | ifgpdigest.xlsx | Row 27 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,024 | ERROR | ifgpdigest.xlsx | Row 28 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,029 | ERROR | ifgpdigest.xlsx | Row 29 | Multi value kosong: Categories
+2025-12-17 14:28:51,030 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 14:28:51,037 | ERROR | ifgpdigest.xlsx | Row 31 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,040 | ERROR | ifgpdigest.xlsx | Row 32 | Multi value kosong: Categories
+2025-12-17 14:28:51,047 | ERROR | ifgpdigest.xlsx | Row 33 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,053 | ERROR | ifgpdigest.xlsx | Row 34 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,057 | ERROR | ifgpdigest.xlsx | Row 35 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,068 | ERROR | ifgpdigest.xlsx | Row 36 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,076 | ERROR | ifgpdigest.xlsx | Row 37 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,083 | ERROR | ifgpdigest.xlsx | Row 38 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,090 | ERROR | ifgpdigest.xlsx | Row 39 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,094 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 14:28:51,100 | ERROR | ifgpdigest.xlsx | Row 41 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,107 | ERROR | ifgpdigest.xlsx | Row 42 | (1054, "Unknown column 'created_at' in 'field list'")
+2025-12-17 14:28:51,107 | INFO | ETL FINISHED
+2025-12-17 14:28:51,174 | INFO | ERROR EXPORT DONE
+2025-12-17 14:28:51,174 | INFO | ETL PROCESS COMPLETED
+2025-12-17 14:30:10,589 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 14:30:10,590 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 14:30:10,949 | ERROR | ifgpdigest.xlsx | Row 1 | Multi value kosong: Categories
+2025-12-17 14:30:10,955 | ERROR | ifgpdigest.xlsx | Row 2 | Multi value kosong: Categories
+2025-12-17 14:30:10,959 | ERROR | ifgpdigest.xlsx | Row 3 | Multi value kosong: Categories
+2025-12-17 14:30:10,968 | ERROR | ifgpdigest.xlsx | Row 4 | Multi value kosong: Categories
+2025-12-17 14:30:11,024 | ERROR | ifgpdigest.xlsx | Row 5 | Multi value kosong: Categories
+2025-12-17 14:30:11,034 | ERROR | ifgpdigest.xlsx | Row 6 | Multi value kosong: Categories
+2025-12-17 14:30:11,040 | ERROR | ifgpdigest.xlsx | Row 7 | Multi value kosong: Categories
+2025-12-17 14:30:11,064 | ERROR | ifgpdigest.xlsx | Row 9 | Multi value kosong: Categories
+2025-12-17 14:30:11,071 | ERROR | ifgpdigest.xlsx | Row 10 | Multi value kosong: Categories
+2025-12-17 14:30:11,106 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 14:30:11,114 | ERROR | ifgpdigest.xlsx | Row 18 | Multi value kosong: Categories
+2025-12-17 14:30:11,122 | ERROR | ifgpdigest.xlsx | Row 20 | Multi value kosong: Categories
+2025-12-17 14:30:11,133 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 14:30:11,161 | ERROR | ifgpdigest.xlsx | Row 29 | Multi value kosong: Categories
+2025-12-17 14:30:11,162 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 14:30:11,169 | ERROR | ifgpdigest.xlsx | Row 32 | Multi value kosong: Categories
+2025-12-17 14:30:11,209 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 14:30:11,217 | INFO | ETL FINISHED
+2025-12-17 14:30:11,265 | INFO | ERROR EXPORT DONE
+2025-12-17 14:30:11,265 | INFO | ETL PROCESS COMPLETED
+2025-12-17 14:48:18,856 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 14:48:18,857 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 14:48:19,328 | ERROR | ifgpdigest.xlsx | Row 1 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2021-09-08 05:10:48',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,330 | ERROR | ifgpdigest.xlsx | Row 2 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2021-09-15 13:41:29',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,332 | ERROR | ifgpdigest.xlsx | Row 3 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2021-09-28 04:51:40',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,333 | ERROR | ifgpdigest.xlsx | Row 4 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2021-10-27 09:04:30',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,335 | ERROR | ifgpdigest.xlsx | Row 5 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2021-11-09 09:05:28',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,337 | ERROR | ifgpdigest.xlsx | Row 6 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2022-01-17 04:09:18',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,340 | ERROR | ifgpdigest.xlsx | Row 7 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2022-02-10 06:09:59',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,342 | ERROR | ifgpdigest.xlsx | Row 8 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2022-11-08 04:40:23',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,346 | ERROR | ifgpdigest.xlsx | Row 9 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2022-11-28 04:15:42',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,348 | ERROR | ifgpdigest.xlsx | Row 10 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Devan Hadrian','2023-02-17 09:49:07',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,349 | ERROR | ifgpdigest.xlsx | Row 11 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2023-02-22 07:54:21',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,351 | ERROR | ifgpdigest.xlsx | Row 12 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2023-07-01 08:54:48',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,353 | ERROR | ifgpdigest.xlsx | Row 13 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2023-08-08 11:39:59',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,355 | ERROR | ifgpdigest.xlsx | Row 14 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Satria Sambijantoro','2023-08-28 17:49:28',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,357 | ERROR | ifgpdigest.xlsx | Row 15 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2023-11-03 04:24:28',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,360 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 14:48:19,363 | ERROR | ifgpdigest.xlsx | Row 17 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Rizky Rizaldi Ronaldo','2024-03-14 07:00:06',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,365 | ERROR | ifgpdigest.xlsx | Row 18 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Ariel Toar Willem Massie','2024-05-02 09:25:47',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,366 | ERROR | ifgpdigest.xlsx | Row 19 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Fadli Jihad Dahana Setiawan','2024-08-14 11:54:46',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,368 | ERROR | ifgpdigest.xlsx | Row 20 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Fadli Jihad Dahana Setiawan','2024-08-27 11:20:33',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,369 | ERROR | ifgpdigest.xlsx | Row 21 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Ibrahim Khoilul Rohman','2024-10-14 13:14:29',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,370 | ERROR | ifgpdigest.xlsx | Row 22 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Ibrahim Khoilul Rohman','2024-10-23 02:11:25',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,371 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 14:48:19,375 | ERROR | ifgpdigest.xlsx | Row 24 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Ariel Bhaskara','2024-10-23 09:05:47',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,377 | ERROR | ifgpdigest.xlsx | Row 25 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Ibrahim Khoilul Rohman','2024-11-20 10:25:38',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,379 | ERROR | ifgpdigest.xlsx | Row 26 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Erin Glory Pavayosa','2024-12-23 11:24:57',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,380 | ERROR | ifgpdigest.xlsx | Row 27 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Erin Glory Pavayosa','2025-01-24 02:43:55',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,382 | ERROR | ifgpdigest.xlsx | Row 28 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Ibrahim Khoilul Rohman','2025-02-28 04:53:59',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,383 | ERROR | ifgpdigest.xlsx | Row 29 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Ezra Pradipta Hafidh','2025-03-21 10:13:20',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,384 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 14:48:19,385 | ERROR | ifgpdigest.xlsx | Row 31 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Kleovan Nathanael Gunawan','2025-03-24 07:50:36',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,386 | ERROR | ifgpdigest.xlsx | Row 32 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Kleovan Nathanael Gunawan','2025-04-23 11:00:01',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,388 | ERROR | ifgpdigest.xlsx | Row 33 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Ibrahim Kholilul Rohman; Nada Serpina ; Erin Glory Pavayosa ; S...' at line 1")
+2025-12-17 14:48:19,390 | ERROR | ifgpdigest.xlsx | Row 34 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Ibrahim Khoilul Rohman','2025-05-27 07:46:36',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,394 | ERROR | ifgpdigest.xlsx | Row 35 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Emil Muhamad','2025-06-25 07:14:56',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,396 | ERROR | ifgpdigest.xlsx | Row 36 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Ibrahim Kholilul Rohman; Erin Glory Pavayosa ; Emil Muhammad','...' at line 1")
+2025-12-17 14:48:19,398 | ERROR | ifgpdigest.xlsx | Row 37 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Afif Narawangsa Luviyanto','2025-08-27 09:44:08',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,403 | ERROR | ifgpdigest.xlsx | Row 39 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Emil Muhamad','2025-09-25 04:07:00',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,405 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 14:48:19,409 | ERROR | ifgpdigest.xlsx | Row 41 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Erin Glory Pavayosa','2025-10-23 06:44:07',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,410 | ERROR | ifgpdigest.xlsx | Row 42 | (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'key) VALUES ('Afif Narawangsa Luviyanto','2025-11-26 01:38:47',NULL,1,'5')' at line 1")
+2025-12-17 14:48:19,411 | WARNING | Mapping tidak ditemukan untuk ~$ifgpdigest.xlsx
+2025-12-17 14:48:19,411 | INFO | ETL FINISHED
+2025-12-17 14:48:19,475 | INFO | ERROR EXPORT DONE
+2025-12-17 14:48:19,475 | INFO | ETL PROCESS COMPLETED
+2025-12-17 14:56:31,976 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 14:56:31,976 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 14:56:32,325 | ERROR | ifgpdigest.xlsx | Row 1 | Multi value kosong: Categories
+2025-12-17 14:56:32,328 | ERROR | ifgpdigest.xlsx | Row 2 | Multi value kosong: Categories
+2025-12-17 14:56:32,334 | ERROR | ifgpdigest.xlsx | Row 3 | Multi value kosong: Categories
+2025-12-17 14:56:32,337 | ERROR | ifgpdigest.xlsx | Row 4 | Multi value kosong: Categories
+2025-12-17 14:56:32,343 | ERROR | ifgpdigest.xlsx | Row 5 | Multi value kosong: Categories
+2025-12-17 14:56:32,347 | ERROR | ifgpdigest.xlsx | Row 6 | Multi value kosong: Categories
+2025-12-17 14:56:32,350 | ERROR | ifgpdigest.xlsx | Row 7 | Multi value kosong: Categories
+2025-12-17 14:56:32,356 | ERROR | ifgpdigest.xlsx | Row 9 | Multi value kosong: Categories
+2025-12-17 14:56:32,361 | ERROR | ifgpdigest.xlsx | Row 10 | Multi value kosong: Categories
+2025-12-17 14:56:32,391 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 14:56:32,401 | ERROR | ifgpdigest.xlsx | Row 18 | Multi value kosong: Categories
+2025-12-17 14:56:32,408 | ERROR | ifgpdigest.xlsx | Row 20 | Multi value kosong: Categories
+2025-12-17 14:56:32,422 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 14:56:32,450 | ERROR | ifgpdigest.xlsx | Row 29 | Multi value kosong: Categories
+2025-12-17 14:56:32,451 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 14:56:32,457 | ERROR | ifgpdigest.xlsx | Row 32 | Multi value kosong: Categories
+2025-12-17 14:56:32,495 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 14:56:32,504 | WARNING | Mapping tidak ditemukan untuk ~$ifgpdigest.xlsx
+2025-12-17 14:56:32,504 | INFO | ETL FINISHED
+2025-12-17 14:56:32,555 | INFO | ERROR EXPORT DONE
+2025-12-17 14:56:32,555 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:05:58,834 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:05:58,835 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:05:59,281 | ERROR | ifgpdigest.xlsx | Row 1 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,318 | ERROR | ifgpdigest.xlsx | Row 2 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,352 | ERROR | ifgpdigest.xlsx | Row 3 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,397 | ERROR | ifgpdigest.xlsx | Row 4 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,439 | ERROR | ifgpdigest.xlsx | Row 5 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,472 | ERROR | ifgpdigest.xlsx | Row 6 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,505 | ERROR | ifgpdigest.xlsx | Row 7 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,544 | ERROR | ifgpdigest.xlsx | Row 8 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,579 | ERROR | ifgpdigest.xlsx | Row 9 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,619 | ERROR | ifgpdigest.xlsx | Row 10 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,657 | ERROR | ifgpdigest.xlsx | Row 11 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,691 | ERROR | ifgpdigest.xlsx | Row 12 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,724 | ERROR | ifgpdigest.xlsx | Row 13 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,775 | ERROR | ifgpdigest.xlsx | Row 14 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,815 | ERROR | ifgpdigest.xlsx | Row 15 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,846 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 15:05:59,880 | ERROR | ifgpdigest.xlsx | Row 17 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,933 | ERROR | ifgpdigest.xlsx | Row 18 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:05:59,969 | ERROR | ifgpdigest.xlsx | Row 19 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,006 | ERROR | ifgpdigest.xlsx | Row 20 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,037 | ERROR | ifgpdigest.xlsx | Row 21 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,069 | ERROR | ifgpdigest.xlsx | Row 22 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,086 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:06:00,134 | ERROR | ifgpdigest.xlsx | Row 24 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,166 | ERROR | ifgpdigest.xlsx | Row 25 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,210 | ERROR | ifgpdigest.xlsx | Row 26 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,259 | ERROR | ifgpdigest.xlsx | Row 27 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,289 | ERROR | ifgpdigest.xlsx | Row 28 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,328 | ERROR | ifgpdigest.xlsx | Row 29 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,342 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:06:00,385 | ERROR | ifgpdigest.xlsx | Row 31 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,421 | ERROR | ifgpdigest.xlsx | Row 32 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,448 | ERROR | ifgpdigest.xlsx | Row 33 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,476 | ERROR | ifgpdigest.xlsx | Row 34 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,523 | ERROR | ifgpdigest.xlsx | Row 35 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,554 | ERROR | ifgpdigest.xlsx | Row 36 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,593 | ERROR | ifgpdigest.xlsx | Row 37 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,654 | ERROR | ifgpdigest.xlsx | Row 38 | (1364, "Field 'title_en' doesn't have a default value")
+2025-12-17 15:06:00,706 | ERROR | ifgpdigest.xlsx | Row 39 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,745 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 15:06:00,784 | ERROR | ifgpdigest.xlsx | Row 41 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,819 | ERROR | ifgpdigest.xlsx | Row 42 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:06:00,820 | WARNING | Mapping tidak ditemukan untuk ~$ifgpdigest.xlsx
+2025-12-17 15:06:00,820 | INFO | ETL FINISHED
+2025-12-17 15:06:00,889 | INFO | ERROR EXPORT DONE
+2025-12-17 15:06:00,889 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:07:47,542 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:07:47,542 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:07:47,936 | ERROR | ifgpdigest.xlsx | Row 1 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:47,994 | ERROR | ifgpdigest.xlsx | Row 2 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,040 | ERROR | ifgpdigest.xlsx | Row 3 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,102 | ERROR | ifgpdigest.xlsx | Row 4 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,159 | ERROR | ifgpdigest.xlsx | Row 5 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,199 | ERROR | ifgpdigest.xlsx | Row 6 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,234 | ERROR | ifgpdigest.xlsx | Row 7 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,274 | ERROR | ifgpdigest.xlsx | Row 8 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,317 | ERROR | ifgpdigest.xlsx | Row 9 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,367 | ERROR | ifgpdigest.xlsx | Row 10 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,407 | ERROR | ifgpdigest.xlsx | Row 11 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,468 | ERROR | ifgpdigest.xlsx | Row 12 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,547 | ERROR | ifgpdigest.xlsx | Row 13 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,598 | ERROR | ifgpdigest.xlsx | Row 14 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,637 | ERROR | ifgpdigest.xlsx | Row 15 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,670 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 15:07:48,722 | ERROR | ifgpdigest.xlsx | Row 17 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,771 | ERROR | ifgpdigest.xlsx | Row 18 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,811 | ERROR | ifgpdigest.xlsx | Row 19 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,858 | ERROR | ifgpdigest.xlsx | Row 20 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,893 | ERROR | ifgpdigest.xlsx | Row 21 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,944 | ERROR | ifgpdigest.xlsx | Row 22 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:48,960 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:07:49,007 | ERROR | ifgpdigest.xlsx | Row 24 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,035 | ERROR | ifgpdigest.xlsx | Row 25 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,087 | ERROR | ifgpdigest.xlsx | Row 26 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,141 | ERROR | ifgpdigest.xlsx | Row 27 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,171 | ERROR | ifgpdigest.xlsx | Row 28 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,210 | ERROR | ifgpdigest.xlsx | Row 29 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,223 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:07:49,267 | ERROR | ifgpdigest.xlsx | Row 31 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,305 | ERROR | ifgpdigest.xlsx | Row 32 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,337 | ERROR | ifgpdigest.xlsx | Row 33 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,370 | ERROR | ifgpdigest.xlsx | Row 34 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,417 | ERROR | ifgpdigest.xlsx | Row 35 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,447 | ERROR | ifgpdigest.xlsx | Row 36 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,494 | ERROR | ifgpdigest.xlsx | Row 37 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,553 | ERROR | ifgpdigest.xlsx | Row 38 | (1364, "Field 'title_en' doesn't have a default value")
+2025-12-17 15:07:49,604 | ERROR | ifgpdigest.xlsx | Row 39 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,637 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 15:07:49,681 | ERROR | ifgpdigest.xlsx | Row 41 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,739 | ERROR | ifgpdigest.xlsx | Row 42 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:07:49,740 | INFO | ETL FINISHED
+2025-12-17 15:07:49,854 | INFO | ERROR EXPORT DONE
+2025-12-17 15:07:49,855 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:10:51,387 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:10:51,388 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:10:51,787 | ERROR | ifgpdigest.xlsx | Row 1 | Multi value kosong: Categories
+2025-12-17 15:10:51,788 | ERROR | ifgpdigest.xlsx | Row 2 | Multi value kosong: Categories
+2025-12-17 15:10:51,790 | ERROR | ifgpdigest.xlsx | Row 3 | Multi value kosong: Categories
+2025-12-17 15:10:51,791 | ERROR | ifgpdigest.xlsx | Row 4 | Multi value kosong: Categories
+2025-12-17 15:10:51,793 | ERROR | ifgpdigest.xlsx | Row 5 | Multi value kosong: Categories
+2025-12-17 15:10:51,795 | ERROR | ifgpdigest.xlsx | Row 6 | Multi value kosong: Categories
+2025-12-17 15:10:51,797 | ERROR | ifgpdigest.xlsx | Row 7 | Multi value kosong: Categories
+2025-12-17 15:10:51,802 | ERROR | ifgpdigest.xlsx | Row 9 | Multi value kosong: Categories
+2025-12-17 15:10:51,805 | ERROR | ifgpdigest.xlsx | Row 10 | Multi value kosong: Categories
+2025-12-17 15:10:51,883 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 15:10:51,891 | ERROR | ifgpdigest.xlsx | Row 18 | Multi value kosong: Categories
+2025-12-17 15:10:51,897 | ERROR | ifgpdigest.xlsx | Row 20 | Multi value kosong: Categories
+2025-12-17 15:10:51,906 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:10:51,931 | ERROR | ifgpdigest.xlsx | Row 29 | Multi value kosong: Categories
+2025-12-17 15:10:51,932 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:10:51,937 | ERROR | ifgpdigest.xlsx | Row 32 | Multi value kosong: Categories
+2025-12-17 15:10:51,969 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 15:10:51,978 | INFO | ETL FINISHED
+2025-12-17 15:10:52,023 | INFO | ERROR EXPORT DONE
+2025-12-17 15:10:52,023 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:12:56,741 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:12:56,742 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:12:57,225 | ERROR | ifgpdigest.xlsx | Row 1 | 'title'
+2025-12-17 15:12:57,239 | ERROR | ifgpdigest.xlsx | Row 2 | 'title'
+2025-12-17 15:12:57,259 | ERROR | ifgpdigest.xlsx | Row 3 | 'title'
+2025-12-17 15:12:57,276 | ERROR | ifgpdigest.xlsx | Row 4 | 'title'
+2025-12-17 15:12:57,291 | ERROR | ifgpdigest.xlsx | Row 5 | 'title'
+2025-12-17 15:12:57,307 | ERROR | ifgpdigest.xlsx | Row 6 | 'title'
+2025-12-17 15:12:57,323 | ERROR | ifgpdigest.xlsx | Row 7 | 'title'
+2025-12-17 15:12:57,339 | ERROR | ifgpdigest.xlsx | Row 8 | 'title'
+2025-12-17 15:12:57,355 | ERROR | ifgpdigest.xlsx | Row 9 | 'title'
+2025-12-17 15:12:57,376 | ERROR | ifgpdigest.xlsx | Row 10 | 'title'
+2025-12-17 15:12:57,390 | ERROR | ifgpdigest.xlsx | Row 11 | 'title'
+2025-12-17 15:12:57,404 | ERROR | ifgpdigest.xlsx | Row 12 | 'title'
+2025-12-17 15:12:57,418 | ERROR | ifgpdigest.xlsx | Row 13 | 'title'
+2025-12-17 15:12:57,434 | ERROR | ifgpdigest.xlsx | Row 14 | 'title'
+2025-12-17 15:12:57,449 | ERROR | ifgpdigest.xlsx | Row 15 | 'title'
+2025-12-17 15:12:57,468 | ERROR | ifgpdigest.xlsx | Row 16 | 'title'
+2025-12-17 15:12:57,483 | ERROR | ifgpdigest.xlsx | Row 17 | 'title'
+2025-12-17 15:12:57,505 | ERROR | ifgpdigest.xlsx | Row 18 | 'title'
+2025-12-17 15:12:57,538 | ERROR | ifgpdigest.xlsx | Row 19 | 'title'
+2025-12-17 15:12:57,556 | ERROR | ifgpdigest.xlsx | Row 20 | 'title'
+2025-12-17 15:12:57,576 | ERROR | ifgpdigest.xlsx | Row 21 | 'title'
+2025-12-17 15:12:57,599 | ERROR | ifgpdigest.xlsx | Row 22 | 'title'
+2025-12-17 15:12:57,618 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:12:57,641 | ERROR | ifgpdigest.xlsx | Row 24 | 'title'
+2025-12-17 15:12:57,671 | ERROR | ifgpdigest.xlsx | Row 25 | 'title'
+2025-12-17 15:12:57,692 | ERROR | ifgpdigest.xlsx | Row 26 | 'title'
+2025-12-17 15:12:57,709 | ERROR | ifgpdigest.xlsx | Row 27 | 'title'
+2025-12-17 15:12:57,723 | ERROR | ifgpdigest.xlsx | Row 28 | 'title'
+2025-12-17 15:12:57,738 | ERROR | ifgpdigest.xlsx | Row 29 | 'title'
+2025-12-17 15:12:57,753 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:12:57,768 | ERROR | ifgpdigest.xlsx | Row 31 | 'title'
+2025-12-17 15:12:57,783 | ERROR | ifgpdigest.xlsx | Row 32 | 'title'
+2025-12-17 15:12:57,797 | ERROR | ifgpdigest.xlsx | Row 33 | 'title'
+2025-12-17 15:12:57,810 | ERROR | ifgpdigest.xlsx | Row 34 | 'title'
+2025-12-17 15:12:57,824 | ERROR | ifgpdigest.xlsx | Row 35 | 'title'
+2025-12-17 15:12:57,838 | ERROR | ifgpdigest.xlsx | Row 36 | 'title'
+2025-12-17 15:12:57,851 | ERROR | ifgpdigest.xlsx | Row 37 | 'title'
+2025-12-17 15:12:57,865 | ERROR | ifgpdigest.xlsx | Row 38 | 'title'
+2025-12-17 15:12:57,879 | ERROR | ifgpdigest.xlsx | Row 39 | 'title'
+2025-12-17 15:12:57,895 | ERROR | ifgpdigest.xlsx | Row 40 | 'title'
+2025-12-17 15:12:57,913 | ERROR | ifgpdigest.xlsx | Row 41 | 'title'
+2025-12-17 15:12:57,928 | ERROR | ifgpdigest.xlsx | Row 42 | 'title'
+2025-12-17 15:12:57,929 | INFO | ETL FINISHED
+2025-12-17 15:12:58,014 | INFO | ERROR EXPORT DONE
+2025-12-17 15:12:58,016 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:30:11,200 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:30:11,252 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:30:11,664 | ERROR | ifgpdigest.xlsx | Row 1 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:11,699 | ERROR | ifgpdigest.xlsx | Row 2 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:11,736 | ERROR | ifgpdigest.xlsx | Row 3 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:11,792 | ERROR | ifgpdigest.xlsx | Row 4 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:11,841 | ERROR | ifgpdigest.xlsx | Row 5 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:11,874 | ERROR | ifgpdigest.xlsx | Row 6 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:11,906 | ERROR | ifgpdigest.xlsx | Row 7 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:11,939 | ERROR | ifgpdigest.xlsx | Row 8 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:11,971 | ERROR | ifgpdigest.xlsx | Row 9 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,022 | ERROR | ifgpdigest.xlsx | Row 10 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,057 | ERROR | ifgpdigest.xlsx | Row 11 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,090 | ERROR | ifgpdigest.xlsx | Row 12 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,126 | ERROR | ifgpdigest.xlsx | Row 13 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,169 | ERROR | ifgpdigest.xlsx | Row 14 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,202 | ERROR | ifgpdigest.xlsx | Row 15 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,231 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 15:30:12,265 | ERROR | ifgpdigest.xlsx | Row 17 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,307 | ERROR | ifgpdigest.xlsx | Row 18 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,343 | ERROR | ifgpdigest.xlsx | Row 19 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,380 | ERROR | ifgpdigest.xlsx | Row 20 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,407 | ERROR | ifgpdigest.xlsx | Row 21 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,435 | ERROR | ifgpdigest.xlsx | Row 22 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,448 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:30:12,488 | ERROR | ifgpdigest.xlsx | Row 24 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,516 | ERROR | ifgpdigest.xlsx | Row 25 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,556 | ERROR | ifgpdigest.xlsx | Row 26 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,594 | ERROR | ifgpdigest.xlsx | Row 27 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,620 | ERROR | ifgpdigest.xlsx | Row 28 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,654 | ERROR | ifgpdigest.xlsx | Row 29 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,667 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:30:12,710 | ERROR | ifgpdigest.xlsx | Row 31 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,747 | ERROR | ifgpdigest.xlsx | Row 32 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,775 | ERROR | ifgpdigest.xlsx | Row 33 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,802 | ERROR | ifgpdigest.xlsx | Row 34 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,846 | ERROR | ifgpdigest.xlsx | Row 35 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,878 | ERROR | ifgpdigest.xlsx | Row 36 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,914 | ERROR | ifgpdigest.xlsx | Row 37 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:12,964 | ERROR | ifgpdigest.xlsx | Row 38 | (1364, "Field 'title_en' doesn't have a default value")
+2025-12-17 15:30:13,015 | ERROR | ifgpdigest.xlsx | Row 39 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:13,053 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 15:30:13,124 | ERROR | ifgpdigest.xlsx | Row 41 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:13,166 | ERROR | ifgpdigest.xlsx | Row 42 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:30:13,167 | INFO | ETL FINISHED
+2025-12-17 15:30:13,242 | INFO | ERROR EXPORT DONE
+2025-12-17 15:30:13,243 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:30:29,418 | INFO | ETL STARTED | DRY_RUN=True
+2025-12-17 15:30:29,419 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:30:29,837 | ERROR | ifgpdigest.xlsx | Row 1 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,837 | ERROR | ifgpdigest.xlsx | Row 2 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,838 | ERROR | ifgpdigest.xlsx | Row 3 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,838 | ERROR | ifgpdigest.xlsx | Row 4 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,839 | ERROR | ifgpdigest.xlsx | Row 5 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,839 | ERROR | ifgpdigest.xlsx | Row 6 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,840 | ERROR | ifgpdigest.xlsx | Row 7 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,841 | ERROR | ifgpdigest.xlsx | Row 8 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,841 | ERROR | ifgpdigest.xlsx | Row 9 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,842 | ERROR | ifgpdigest.xlsx | Row 10 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,844 | ERROR | ifgpdigest.xlsx | Row 11 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,845 | ERROR | ifgpdigest.xlsx | Row 12 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,846 | ERROR | ifgpdigest.xlsx | Row 13 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,849 | ERROR | ifgpdigest.xlsx | Row 14 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,850 | ERROR | ifgpdigest.xlsx | Row 15 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,851 | ERROR | ifgpdigest.xlsx | Row 16 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,852 | ERROR | ifgpdigest.xlsx | Row 17 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,852 | ERROR | ifgpdigest.xlsx | Row 18 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,853 | ERROR | ifgpdigest.xlsx | Row 19 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,854 | ERROR | ifgpdigest.xlsx | Row 20 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,855 | ERROR | ifgpdigest.xlsx | Row 21 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,856 | ERROR | ifgpdigest.xlsx | Row 22 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,858 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:30:29,860 | ERROR | ifgpdigest.xlsx | Row 24 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,861 | ERROR | ifgpdigest.xlsx | Row 25 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,862 | ERROR | ifgpdigest.xlsx | Row 26 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,863 | ERROR | ifgpdigest.xlsx | Row 27 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,865 | ERROR | ifgpdigest.xlsx | Row 28 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,865 | ERROR | ifgpdigest.xlsx | Row 29 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,866 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:30:29,866 | ERROR | ifgpdigest.xlsx | Row 31 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,867 | ERROR | ifgpdigest.xlsx | Row 32 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,868 | ERROR | ifgpdigest.xlsx | Row 33 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,868 | ERROR | ifgpdigest.xlsx | Row 34 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,869 | ERROR | ifgpdigest.xlsx | Row 35 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,870 | ERROR | ifgpdigest.xlsx | Row 36 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,871 | ERROR | ifgpdigest.xlsx | Row 37 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,872 | ERROR | ifgpdigest.xlsx | Row 38 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,874 | ERROR | ifgpdigest.xlsx | Row 39 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,876 | ERROR | ifgpdigest.xlsx | Row 40 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,878 | ERROR | ifgpdigest.xlsx | Row 41 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,879 | ERROR | ifgpdigest.xlsx | Row 42 | 'NoneType' object has no attribute 'execute'
+2025-12-17 15:30:29,880 | INFO | ETL FINISHED
+2025-12-17 15:30:29,948 | INFO | ERROR EXPORT DONE
+2025-12-17 15:30:29,949 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:32:16,020 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:32:16,070 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:32:16,536 | ERROR | ifgpdigest.xlsx | Row 1 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:16,584 | ERROR | ifgpdigest.xlsx | Row 2 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:16,639 | ERROR | ifgpdigest.xlsx | Row 3 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:16,727 | ERROR | ifgpdigest.xlsx | Row 4 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:16,823 | ERROR | ifgpdigest.xlsx | Row 5 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:16,867 | ERROR | ifgpdigest.xlsx | Row 6 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:16,915 | ERROR | ifgpdigest.xlsx | Row 7 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:16,967 | ERROR | ifgpdigest.xlsx | Row 8 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,020 | ERROR | ifgpdigest.xlsx | Row 9 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,081 | ERROR | ifgpdigest.xlsx | Row 10 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,127 | ERROR | ifgpdigest.xlsx | Row 11 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,163 | ERROR | ifgpdigest.xlsx | Row 12 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,199 | ERROR | ifgpdigest.xlsx | Row 13 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,243 | ERROR | ifgpdigest.xlsx | Row 14 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,284 | ERROR | ifgpdigest.xlsx | Row 15 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,337 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 15:32:17,377 | ERROR | ifgpdigest.xlsx | Row 17 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,419 | ERROR | ifgpdigest.xlsx | Row 18 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,452 | ERROR | ifgpdigest.xlsx | Row 19 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,486 | ERROR | ifgpdigest.xlsx | Row 20 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,516 | ERROR | ifgpdigest.xlsx | Row 21 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,545 | ERROR | ifgpdigest.xlsx | Row 22 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,558 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:32:17,619 | ERROR | ifgpdigest.xlsx | Row 24 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,651 | ERROR | ifgpdigest.xlsx | Row 25 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,703 | ERROR | ifgpdigest.xlsx | Row 26 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,745 | ERROR | ifgpdigest.xlsx | Row 27 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,775 | ERROR | ifgpdigest.xlsx | Row 28 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,809 | ERROR | ifgpdigest.xlsx | Row 29 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,823 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:32:17,870 | ERROR | ifgpdigest.xlsx | Row 31 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,909 | ERROR | ifgpdigest.xlsx | Row 32 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,939 | ERROR | ifgpdigest.xlsx | Row 33 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:17,969 | ERROR | ifgpdigest.xlsx | Row 34 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:18,014 | ERROR | ifgpdigest.xlsx | Row 35 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:18,045 | ERROR | ifgpdigest.xlsx | Row 36 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:18,082 | ERROR | ifgpdigest.xlsx | Row 37 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:18,134 | ERROR | ifgpdigest.xlsx | Row 38 | (1364, "Field 'title_en' doesn't have a default value")
+2025-12-17 15:32:18,186 | ERROR | ifgpdigest.xlsx | Row 39 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:18,257 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 15:32:18,319 | ERROR | ifgpdigest.xlsx | Row 41 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:18,360 | ERROR | ifgpdigest.xlsx | Row 42 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:32:18,361 | INFO | ETL FINISHED
+2025-12-17 15:32:18,428 | INFO | ERROR EXPORT DONE
+2025-12-17 15:32:18,428 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:33:44,396 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:33:44,405 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:33:44,709 | ERROR | ifgpdigest.xlsx | Row 1 | Multi value kosong: Categories
+2025-12-17 15:33:44,710 | ERROR | ifgpdigest.xlsx | Row 2 | Multi value kosong: Categories
+2025-12-17 15:33:44,712 | ERROR | ifgpdigest.xlsx | Row 3 | Multi value kosong: Categories
+2025-12-17 15:33:44,714 | ERROR | ifgpdigest.xlsx | Row 4 | Multi value kosong: Categories
+2025-12-17 15:33:44,716 | ERROR | ifgpdigest.xlsx | Row 5 | Multi value kosong: Categories
+2025-12-17 15:33:44,718 | ERROR | ifgpdigest.xlsx | Row 6 | Multi value kosong: Categories
+2025-12-17 15:33:44,720 | ERROR | ifgpdigest.xlsx | Row 7 | Multi value kosong: Categories
+2025-12-17 15:33:44,727 | ERROR | ifgpdigest.xlsx | Row 9 | Multi value kosong: Categories
+2025-12-17 15:33:44,730 | ERROR | ifgpdigest.xlsx | Row 10 | Multi value kosong: Categories
+2025-12-17 15:33:44,760 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 15:33:44,769 | ERROR | ifgpdigest.xlsx | Row 18 | Multi value kosong: Categories
+2025-12-17 15:33:44,775 | ERROR | ifgpdigest.xlsx | Row 20 | Multi value kosong: Categories
+2025-12-17 15:33:44,786 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:33:44,807 | ERROR | ifgpdigest.xlsx | Row 29 | Multi value kosong: Categories
+2025-12-17 15:33:44,808 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:33:44,816 | ERROR | ifgpdigest.xlsx | Row 32 | Multi value kosong: Categories
+2025-12-17 15:33:44,844 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 15:33:44,854 | INFO | ETL FINISHED
+2025-12-17 15:33:44,905 | INFO | ERROR EXPORT DONE
+2025-12-17 15:33:44,906 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:35:41,070 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:35:41,077 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:35:41,453 | ERROR | ifgpdigest.xlsx | Row 1 | Multi value kosong: Categories
+2025-12-17 15:35:41,454 | ERROR | ifgpdigest.xlsx | Row 2 | Multi value kosong: Categories
+2025-12-17 15:35:41,455 | ERROR | ifgpdigest.xlsx | Row 3 | Multi value kosong: Categories
+2025-12-17 15:35:41,457 | ERROR | ifgpdigest.xlsx | Row 4 | Multi value kosong: Categories
+2025-12-17 15:35:41,458 | ERROR | ifgpdigest.xlsx | Row 5 | Multi value kosong: Categories
+2025-12-17 15:35:41,459 | ERROR | ifgpdigest.xlsx | Row 6 | Multi value kosong: Categories
+2025-12-17 15:35:41,460 | ERROR | ifgpdigest.xlsx | Row 7 | Multi value kosong: Categories
+2025-12-17 15:35:41,470 | ERROR | ifgpdigest.xlsx | Row 9 | Multi value kosong: Categories
+2025-12-17 15:35:41,473 | ERROR | ifgpdigest.xlsx | Row 10 | Multi value kosong: Categories
+2025-12-17 15:35:41,499 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 15:35:41,514 | ERROR | ifgpdigest.xlsx | Row 18 | Multi value kosong: Categories
+2025-12-17 15:35:41,521 | ERROR | ifgpdigest.xlsx | Row 20 | Multi value kosong: Categories
+2025-12-17 15:35:41,529 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:35:41,555 | ERROR | ifgpdigest.xlsx | Row 29 | Multi value kosong: Categories
+2025-12-17 15:35:41,556 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:35:41,564 | ERROR | ifgpdigest.xlsx | Row 32 | Multi value kosong: Categories
+2025-12-17 15:35:41,595 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 15:35:41,605 | INFO | ETL FINISHED
+2025-12-17 15:35:41,653 | INFO | ERROR EXPORT DONE
+2025-12-17 15:35:41,653 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:35:53,261 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:35:53,327 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:35:53,678 | ERROR | ifgpdigest.xlsx | Row 1 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:53,716 | ERROR | ifgpdigest.xlsx | Row 2 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:53,764 | ERROR | ifgpdigest.xlsx | Row 3 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:53,824 | ERROR | ifgpdigest.xlsx | Row 4 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:53,870 | ERROR | ifgpdigest.xlsx | Row 5 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:53,903 | ERROR | ifgpdigest.xlsx | Row 6 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:53,940 | ERROR | ifgpdigest.xlsx | Row 7 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:53,979 | ERROR | ifgpdigest.xlsx | Row 8 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,020 | ERROR | ifgpdigest.xlsx | Row 9 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,065 | ERROR | ifgpdigest.xlsx | Row 10 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,103 | ERROR | ifgpdigest.xlsx | Row 11 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,143 | ERROR | ifgpdigest.xlsx | Row 12 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,184 | ERROR | ifgpdigest.xlsx | Row 13 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,227 | ERROR | ifgpdigest.xlsx | Row 14 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,267 | ERROR | ifgpdigest.xlsx | Row 15 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,295 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 15:35:54,333 | ERROR | ifgpdigest.xlsx | Row 17 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,378 | ERROR | ifgpdigest.xlsx | Row 18 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,413 | ERROR | ifgpdigest.xlsx | Row 19 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,452 | ERROR | ifgpdigest.xlsx | Row 20 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,483 | ERROR | ifgpdigest.xlsx | Row 21 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,512 | ERROR | ifgpdigest.xlsx | Row 22 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,526 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:35:54,568 | ERROR | ifgpdigest.xlsx | Row 24 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,597 | ERROR | ifgpdigest.xlsx | Row 25 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,644 | ERROR | ifgpdigest.xlsx | Row 26 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,688 | ERROR | ifgpdigest.xlsx | Row 27 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,717 | ERROR | ifgpdigest.xlsx | Row 28 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,752 | ERROR | ifgpdigest.xlsx | Row 29 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,764 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:35:54,803 | ERROR | ifgpdigest.xlsx | Row 31 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,837 | ERROR | ifgpdigest.xlsx | Row 32 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,865 | ERROR | ifgpdigest.xlsx | Row 33 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,892 | ERROR | ifgpdigest.xlsx | Row 34 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,945 | ERROR | ifgpdigest.xlsx | Row 35 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:54,972 | ERROR | ifgpdigest.xlsx | Row 36 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:55,009 | ERROR | ifgpdigest.xlsx | Row 37 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:55,062 | ERROR | ifgpdigest.xlsx | Row 38 | (1364, "Field 'title_en' doesn't have a default value")
+2025-12-17 15:35:55,105 | ERROR | ifgpdigest.xlsx | Row 39 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:55,148 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 15:35:55,208 | ERROR | ifgpdigest.xlsx | Row 41 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:55,252 | ERROR | ifgpdigest.xlsx | Row 42 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:35:55,253 | INFO | ETL FINISHED
+2025-12-17 15:35:55,348 | INFO | ERROR EXPORT DONE
+2025-12-17 15:35:55,349 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:36:31,961 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:36:32,007 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:36:32,351 | ERROR | ifgpdigest.xlsx | Row 1 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,386 | ERROR | ifgpdigest.xlsx | Row 2 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,419 | ERROR | ifgpdigest.xlsx | Row 3 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,460 | ERROR | ifgpdigest.xlsx | Row 4 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,502 | ERROR | ifgpdigest.xlsx | Row 5 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,542 | ERROR | ifgpdigest.xlsx | Row 6 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,578 | ERROR | ifgpdigest.xlsx | Row 7 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,612 | ERROR | ifgpdigest.xlsx | Row 8 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,651 | ERROR | ifgpdigest.xlsx | Row 9 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,703 | ERROR | ifgpdigest.xlsx | Row 10 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,740 | ERROR | ifgpdigest.xlsx | Row 11 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,799 | ERROR | ifgpdigest.xlsx | Row 12 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,845 | ERROR | ifgpdigest.xlsx | Row 13 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,887 | ERROR | ifgpdigest.xlsx | Row 14 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,927 | ERROR | ifgpdigest.xlsx | Row 15 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:32,960 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 15:36:33,000 | ERROR | ifgpdigest.xlsx | Row 17 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,049 | ERROR | ifgpdigest.xlsx | Row 18 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,090 | ERROR | ifgpdigest.xlsx | Row 19 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,134 | ERROR | ifgpdigest.xlsx | Row 20 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,171 | ERROR | ifgpdigest.xlsx | Row 21 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,202 | ERROR | ifgpdigest.xlsx | Row 22 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,219 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:36:33,271 | ERROR | ifgpdigest.xlsx | Row 24 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,303 | ERROR | ifgpdigest.xlsx | Row 25 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,347 | ERROR | ifgpdigest.xlsx | Row 26 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,389 | ERROR | ifgpdigest.xlsx | Row 27 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,417 | ERROR | ifgpdigest.xlsx | Row 28 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,453 | ERROR | ifgpdigest.xlsx | Row 29 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,467 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:36:33,513 | ERROR | ifgpdigest.xlsx | Row 31 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,556 | ERROR | ifgpdigest.xlsx | Row 32 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,590 | ERROR | ifgpdigest.xlsx | Row 33 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,621 | ERROR | ifgpdigest.xlsx | Row 34 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,667 | ERROR | ifgpdigest.xlsx | Row 35 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,695 | ERROR | ifgpdigest.xlsx | Row 36 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,731 | ERROR | ifgpdigest.xlsx | Row 37 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,787 | ERROR | ifgpdigest.xlsx | Row 38 | (1364, "Field 'title_en' doesn't have a default value")
+2025-12-17 15:36:33,834 | ERROR | ifgpdigest.xlsx | Row 39 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,874 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 15:36:33,915 | ERROR | ifgpdigest.xlsx | Row 41 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,951 | ERROR | ifgpdigest.xlsx | Row 42 | (1366, "Incorrect integer value: '' for column 'key' at row 1")
+2025-12-17 15:36:33,951 | INFO | ETL FINISHED
+2025-12-17 15:36:34,006 | INFO | ERROR EXPORT DONE
+2025-12-17 15:36:34,006 | INFO | ETL PROCESS COMPLETED
+2025-12-17 15:37:20,418 | INFO | ETL STARTED | DRY_RUN=False
+2025-12-17 15:37:20,478 | INFO | Processing file: ifgpdigest.xlsx
+2025-12-17 15:37:20,924 | ERROR | ifgpdigest.xlsx | Row 1 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:20,969 | ERROR | ifgpdigest.xlsx | Row 2 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,008 | ERROR | ifgpdigest.xlsx | Row 3 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,049 | ERROR | ifgpdigest.xlsx | Row 4 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,092 | ERROR | ifgpdigest.xlsx | Row 5 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,342 | ERROR | ifgpdigest.xlsx | Row 6 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,376 | ERROR | ifgpdigest.xlsx | Row 7 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,417 | ERROR | ifgpdigest.xlsx | Row 8 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,456 | ERROR | ifgpdigest.xlsx | Row 9 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,501 | ERROR | ifgpdigest.xlsx | Row 10 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,540 | ERROR | ifgpdigest.xlsx | Row 11 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,583 | ERROR | ifgpdigest.xlsx | Row 12 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,622 | ERROR | ifgpdigest.xlsx | Row 13 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,670 | ERROR | ifgpdigest.xlsx | Row 14 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,707 | ERROR | ifgpdigest.xlsx | Row 15 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,735 | ERROR | ifgpdigest.xlsx | Row 16 | Multi value kosong: Categories
+2025-12-17 15:37:21,773 | ERROR | ifgpdigest.xlsx | Row 17 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,817 | ERROR | ifgpdigest.xlsx | Row 18 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,855 | ERROR | ifgpdigest.xlsx | Row 19 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,893 | ERROR | ifgpdigest.xlsx | Row 20 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,920 | ERROR | ifgpdigest.xlsx | Row 21 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,948 | ERROR | ifgpdigest.xlsx | Row 22 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:21,961 | ERROR | ifgpdigest.xlsx | Row 23 | Multi value kosong: Editor Author
+2025-12-17 15:37:22,005 | ERROR | ifgpdigest.xlsx | Row 24 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,034 | ERROR | ifgpdigest.xlsx | Row 25 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,078 | ERROR | ifgpdigest.xlsx | Row 26 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,122 | ERROR | ifgpdigest.xlsx | Row 27 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,164 | ERROR | ifgpdigest.xlsx | Row 28 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,198 | ERROR | ifgpdigest.xlsx | Row 29 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,212 | ERROR | ifgpdigest.xlsx | Row 30 | Multi value kosong: Editor Author
+2025-12-17 15:37:22,255 | ERROR | ifgpdigest.xlsx | Row 31 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,289 | ERROR | ifgpdigest.xlsx | Row 32 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,316 | ERROR | ifgpdigest.xlsx | Row 33 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,349 | ERROR | ifgpdigest.xlsx | Row 34 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,397 | ERROR | ifgpdigest.xlsx | Row 35 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,430 | ERROR | ifgpdigest.xlsx | Row 36 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,471 | ERROR | ifgpdigest.xlsx | Row 37 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,528 | ERROR | ifgpdigest.xlsx | Row 38 | (1364, "Field 'title_en' doesn't have a default value")
+2025-12-17 15:37:22,579 | ERROR | ifgpdigest.xlsx | Row 39 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,618 | ERROR | ifgpdigest.xlsx | Row 40 | Multi value kosong: Categories
+2025-12-17 15:37:22,654 | ERROR | ifgpdigest.xlsx | Row 41 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,691 | ERROR | ifgpdigest.xlsx | Row 42 | (1364, "Field 'key' doesn't have a default value")
+2025-12-17 15:37:22,692 | INFO | ETL FINISHED
+2025-12-17 15:37:22,765 | INFO | ERROR EXPORT DONE
+2025-12-17 15:37:22,765 | INFO | ETL PROCESS COMPLETED

@@ -1,0 +1,109 @@
+{
+  "sheet": "IFGPDigest",
+
+  "tables": [
+
+    {
+      "name": "tbl_progres_writers",
+
+      "multi_value": {
+        "column": "Editor Author",
+        "separator": ","
+      },
+
+      "unique_by": ["name"],
+
+      "columns": {
+        "Editor Author": "name",
+        "Date": "created_at",
+        "Updateddate": "updated_at"
+      },
+
+      "fixed_values": {
+        "status": 1
+      },
+
+      "return": {
+        "type": "list",
+        "as": "writers_ids"
+      }
+    },
+
+    {
+      "name": "tbl_progres_topics",
+
+      "multi_value": {
+        "column": "Categories",
+        "separator": ","
+      },
+
+      "unique_by": ["title"],
+
+      "columns": {
+        "Categories": "title",
+        "Date": "created_at",
+        "Updateddate": "updated_at"
+      },
+
+      "fixed_values": {
+        "status": 1,
+        "flag": "TPHR"
+      },
+
+      "return": {
+        "type": "list",
+        "as": "topic_ids"
+      }
+    },
+
+    {
+      "name": "tbl_progres_dtl_publications",
+
+      "upsert": {
+        "unique_by": ["title", "id_publications"]
+      },
+
+      "columns": {
+        "Title": "title",
+        "Content": "description",
+        "FILE": "item_file",
+        "Date": "created_at",
+        "Updateddate": "updated_at"
+      },
+
+      "fixed_values": {
+        "id_publications": 2,
+        "status": 1
+      },
+
+      "foreign_keys": {
+        "id_writers": {
+          "from": "writers_ids",
+          "join": ","
+        }
+      },
+
+      "return": {
+        "type": "single",
+        "as": "dtl_id"
+      }
+    },
+
+    {
+      "name": "tbl_progres_klasifikasi_publications",
+
+      "pivot": {
+        "parent": {
+          "column": "id_dtl_publications",
+          "from": "dtl_id"
+        },
+        "child": {
+          "column": "id_topics",
+          "from": "topic_ids"
+        },
+        "delete_before_insert": true,
+        "unique": true
+      }
+    }
+  ]
+}
